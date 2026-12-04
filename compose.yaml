@@ -47,7 +47,7 @@ x-minio-user: &minio-user "10002:10002"
 services:
   postgres:
     <<: *data-service
-    image: postgres:18-alpine@sha256:1018733457011bf88d81db98cf43aac6d5150afc18787dbe204771fedf80ff95
+    image: postgres:18-alpine@sha256:0115267ab5a509022df9319c77be365cef335adb71556c75f60f5360ee247e71
     user: postgres  # uid 70 in the image; the volume's root dir is world-writable there, so initdb works too
     environment:
       POSTGRES_USER: ${POSTGRES_USER:?}
